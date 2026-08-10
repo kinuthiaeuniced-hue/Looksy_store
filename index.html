@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Looksy | Practical Products Made Simple</title>
+  <meta name="description" content="Looksy - practical products designed to make everyday work easier.">
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:Arial,Helvetica,sans-serif;background:#f7f7f7;color:#222;line-height:1.5}
+    header{background:#111;color:#fff;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+    .logo{font-size:28px;font-weight:800;letter-spacing:.5px}
+    nav a{color:#fff;text-decoration:none;margin-left:20px;font-size:14px}
+    .hero{padding:70px 6%;background:#fff;text-align:center}
+    .hero h1{font-size:clamp(36px,7vw,64px);margin-bottom:15px}
+    .hero p{max-width:650px;margin:0 auto 25px;color:#666;font-size:18px}
+    .btn{display:inline-block;background:#111;color:#fff;text-decoration:none;padding:13px 22px;border-radius:8px;font-weight:700}
+    section{padding:50px 6%;max-width:1200px;margin:auto}
+    .section-title{text-align:center;margin-bottom:30px;font-size:30px}
+    .products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+    .card{background:#fff;border-radius:14px;padding:22px;box-shadow:0 4px 18px rgba(0,0,0,.07)}
+    .product-image{height:150px;border-radius:10px;background:#eee;display:flex;align-items:center;justify-content:center;font-size:54px;margin-bottom:18px}
+    .card h3{margin-bottom:8px}
+    .card p{color:#666;font-size:14px;margin-bottom:15px}
+    .price{font-weight:800;font-size:20px;margin-bottom:15px}
+    .about{background:#111;color:#fff;max-width:none}
+    .about-inner{max-width:1000px;margin:auto;text-align:center}
+    .about p{color:#ddd;max-width:700px;margin:10px auto}
+    footer{background:#0b0b0b;color:#aaa;text-align:center;padding:25px}
+    @media(max-width:600px){nav{display:none}.hero{padding:55px 6%}.hero p{font-size:16px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">LOOKSY</div>
+    <nav><a href="#products">Products</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1>Make Everyday Work Easier.</h1>
+      <p>Discover practical, useful products selected to make everyday tasks simpler, smarter and more convenient.</p>
+      <a class="btn" href="#products">Shop Products</a>
+    </div>
+
+    <section id="products">
+      <h2 class="section-title">Featured Products</h2>
+      <div class="products">
+        <article class="card">
+          <div class="product-image">🧹</div>
+          <h3>Smart Cleaning Tool</h3>
+          <p>A practical helper for making everyday cleaning faster and easier.</p>
+          <div class="price">Coming Soon</div>
+          <a class="btn" href="#contact">Ask About Product</a>
+        </article>
+        <article class="card">
+          <div class="product-image">🏠</div>
+          <h3>Home Helper</h3>
+          <p>Useful household products chosen with convenience and simplicity in mind.</p>
+          <div class="price">Coming Soon</div>
+          <a class="btn" href="#contact">Ask About Product</a>
+        </article>
+        <article class="card">
+          <div class="product-image">🔧</div>
+          <h3>Everyday Gadget</h3>
+          <p>Simple practical gadgets that can save time and reduce everyday effort.</p>
+          <div class="price">Coming Soon</div>
+          <a class="btn" href="#contact">Ask About Product</a>
+        </article>
+        <article class="card">
+          <div class="product-image">✨</div>
+          <h3>More Useful Finds</h3>
+          <p>We are continuously adding practical products worth having.</p>
+          <div class="price">Coming Soon</div>
+          <a class="btn" href="#contact">Ask About Product</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-inner">
+        <h2>Why Looksy?</h2>
+        <p>Looksy focuses on practical products that solve everyday problems and make life a little easier.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">Ready to Shop?</h2>
+      <p style="text-align:center;color:#666;margin-bottom:20px">Contact us to ask about available products, prices and delivery.</p>
+      <div style="text-align:center">
+        <a class="btn" href="mailto:YOUR_EMAIL@example.com">Contact Looksy</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Looksy. Practical products made simple.</footer>
+</body>
+</html>
